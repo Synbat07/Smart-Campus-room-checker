@@ -25,7 +25,10 @@ class Result:
 
 def _duration_message(duration_minutes):
     """Feedback shown when the requested duration is outside 1..120 minutes."""
-    return "Invalid duration."
+    return (
+        "Booking duration must be between 1 and 120 minutes. "
+        f"You requested {duration_minutes} minutes."
+    )
 
 
 class RoomChecker:
