@@ -8,6 +8,9 @@ This report distinguishes GitHub-published work from local verification. Both ta
 
 - **Student:** Sauytbay Togzhan
 - **Student ID:** 24B031098
+- **Teammate:** Shakirova Synbat
+- **Teammate ID:** 24B031767
+- **Class schedule:** Tuesday, 13:00–15:50
 - **University:** KBTU
 - **Project:** Smart Campus Room Availability Checker
 - **Language:** Python 3.10+ project; tests executed with Python 3.13.2
@@ -27,8 +30,8 @@ The project checks availability of fictional campus rooms for requested time slo
 
 ## 2. Team roles
 
-- **Sauytbay Togzhan (`Togzhan077`):** authored and published the Issue #2 regression tests and, after verifying no teammate fix branch or PR existed, authored the separate Issue #1 feedback fix under the student's own account.
-- **Synbat07:** teammate and requested independent human reviewer on PRs #3 and #4. No work is attributed to Synbat07 unless published from that account.
+- **Sauytbay Togzhan (`Togzhan077`):** student responsible for Issue #2 regression tests; also authored the separate Issue #1 validation-feedback fix under the student's own account after confirming no teammate fix branch or PR existed.
+- **Shakirova Synbat (`Synbat07`):** teammate responsible for independent human review; requested as reviewer on PRs #3 and #4. The report does not attribute the published fix commit to this teammate.
 
 ## 3. Repository and baseline
 
@@ -177,7 +180,7 @@ Actual terminal logs are saved outside the repository:
 - `C:\Users\User\Documents\Practice13-evidence\combined-pr3-pr4-pytest.txt`
 - `C:\Users\User\Documents\Practice13-evidence\combined-pr3-pr4-demo.txt`
 
-Genuine browser screenshots of the AI review comments on PR #3 and PR #4 were captured in this chat, but are not stored as local files in the evidence folder. One earlier screenshot of the regression test file was also captured in this chat. Capture and save the remaining screenshots locally as needed:
+Some real browser screenshots of the AI review comments on PR #3 and PR #4, and the regression test file, were captured in this chat, but are not stored as local files in the evidence folder. The requested screenshot set has not been fully captured as files; no placeholder or fabricated screenshot is presented as evidence. Capture and save genuine screenshots locally as needed:
 
 1. Repository structure: https://github.com/Synbat07/Smart-Campus-room-checker
 2. Baseline commit: https://github.com/Synbat07/Smart-Campus-room-checker/commit/020c9bffcb7cb096128c909c99dd74a855cadd0a
